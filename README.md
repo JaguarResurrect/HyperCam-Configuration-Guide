@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://qnughpqxatp.nelkora.top/)** |
+| **Direct link** | **[Link](https://ytgtqxoszne.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://qnughpqxatp.nelkora.top/)** in your browser
+1. Open **[Download](https://ytgtqxoszne.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# HyperCam Pro on Windows — setup & troubleshooting
-
-**HyperCam-Configuration-Guide**
-
-Notes for users who need HyperCam Pro running on Windows — especially when hypercam setup fails, updates break, or the app won't start.
-
----
 
 ## Get HyperCam Pro on Windows
 
